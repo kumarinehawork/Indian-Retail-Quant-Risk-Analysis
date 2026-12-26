@@ -13,3 +13,12 @@ Here is what I found after studying 5 years of company financials (FY22–FY26) 
 
 Swipe through the slides to see the 5-year tables, comparison charts, and risk breakdown! Would love to hear thoughts and feedback from finance professionals.
 
+# Black Scholes Model
+Option Greeks Valuation Lab using the Black-Scholes (BS) and dividend-adjusted Black-Scholes-Merton (BSM) models in Excel! 📊📈
+Using live NSE derivatives market data for NIFTY 50 and Trent Ltd., I built an interactive pricing and risk engine to evaluate theoretical option fair values against live market prices:
+
+🔹 Model vs. Market Valuation: Computed theoretical Call and Put fair values across BS and BSM frameworks (T = 2 trading days), benchmarking model prices against live NSE Last Traded Prices (LTP) to flag overvalued/undervalued contracts ahead of expiry.
+
+🔹 Option Greeks Sensitivity Analysis: Calculated Delta (Δ), Gamma (Γ), Vega (ν), and daily Theta (Θ) for both index (NIFTY 50) and single-stock (Trent) options to measure directional exposure, volatility sensitivity, and daily time decay.
+
+🔹 Interactive Scenario Testing: Designed dynamic Excel inputs allowing instant recalculation of fair value and Greeks across changing spot prices, strike levels, and implied volatilities.
