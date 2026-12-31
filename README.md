@@ -22,3 +22,9 @@ Using live NSE derivatives market data for NIFTY 50 and Trent Ltd., I built an i
 🔹 Option Greeks Sensitivity Analysis: Calculated Delta (Δ), Gamma (Γ), Vega (ν), and daily Theta (Θ) for both index (NIFTY 50) and single-stock (Trent) options to measure directional exposure, volatility sensitivity, and daily time decay.
 
 🔹 Interactive Scenario Testing: Designed dynamic Excel inputs allowing instant recalculation of fair value and Greeks across changing spot prices, strike levels, and implied volatilities.
+
+#Stochastic Interest Rate & Stochastic Volatility Modeling (Vasicek & Heston Models) built in Excel! 📊📈
+While standard models like Black-Scholes assume constant interest rates and constant volatility, real financial markets experience mean-reverting yield shifts and sudden volatility spikes. To model these dynamics across 252 trading days (1-Year Horizon), I built two simulation engines:
+🔹 Vasicek Stochastic Interest Rate Model: Simulated multi-path daily interest rate trajectories (r₀ = 6.75%), demonstrating how yields fluctuate randomly while pulling back toward a long-term equilibrium mean (6.50%).
+🔹 Heston Stochastic Volatility Model: Modeled time-varying variance (V₀ = 0.0225, long-run variance θ = 0.0324) coupled with simulated equity price paths using correlated Brownian motions (ρ = -0.70) to capture the leverage effect—where market downturns trigger sharp volatility spikes.
+Swipe through the charts below to see the simulated interest rate trajectories and Heston volatility paths! Always open to feedback from finance and quantitative risk professionals.
